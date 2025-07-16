@@ -2,15 +2,13 @@
 
 This is the official repository of the CPLSR as described in the "Cross-Domain Few-Shot Learning with Coalescent Projections and Latent Space Reservation" paper.
 
-**This repository is offered for a double-blind review process. Reviewers are requested not to look for snippets externally or try to de-anonymize the authors in accordance with the conference guidelines.**
-
 ## Preparing datasets
 
 Follow the instructions of the [BSCD-FSL benchmark's repository](https://github.com/IBM/cdfsl-benchmark) to download the Mini-ImageNet, ChestX, ISIC2018, EuroSAT, and Plant Disease datasets.
 
 You can create the [Mini-ImageNet](https://github.com/yaoyao-liu/mini-imagenet-tools) and [Tiered-ImageNet](https://github.com/yaoyao-liu/tiered-imagenet-tools) from the provided links with the "--image_resize 224" argument.
 
-You can optionally create tar archive from the datasets and put them in the same directories. You should update the configs.py file.
+You can optionally create tar archives from the datasets and put them in the same directories. You should update the configs.py file.
 
 ## Creating the conda environment
 
